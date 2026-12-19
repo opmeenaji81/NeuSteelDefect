@@ -13,7 +13,7 @@ CLASSES_PATH = ROOT / "models" / "class_names.json"
 SAMPLES_DIR = ROOT / "samples"
 IMG_SIZE = (200, 200)
 
-st.set_page_config(page_title="Steel Defect Detector", page_icon="🔍", layout="centered")
+st.set_page_config(page_title="Steel Defect Detector",layout="centered")
 
 
 @st.cache_resource
